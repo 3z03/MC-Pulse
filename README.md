@@ -1,3 +1,5 @@
+# https://msc.sotarcloud.xyz/
+<hr>
 # MC Pulse — Kiểm tra Server Minecraft & Discord Webhook
 
 Trang web cho phép bất kỳ ai nhập địa chỉ IP / tên miền máy chủ Minecraft (**Java Edition** hoặc **Bedrock Edition**) để kiểm tra:
